@@ -1,0 +1,10 @@
+Django>=5.0,<5.1
+djangorestframework
+django-filter
+psycopg2-binary
+django-cryptography
+pandas
+scikit-learn
+requests
+django-environ
+django-cors-headers
